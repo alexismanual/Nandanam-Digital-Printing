@@ -223,8 +223,30 @@ img {
   display: block;
 }
 
-.logo span span {
+.logo-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.logo-text-main {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1;
   color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logo-text-sub {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--secondary);
+  text-transform: uppercase;
+  line-height: 1;
+  margin-top: 4px;
 }
 
 .nav-links {
@@ -874,7 +896,11 @@ img {
   margin-bottom: 1rem;
 }
 
-.footer-logo span span {
+.footer-logo .logo-text-main {
+  color: var(--white);
+}
+
+.footer-logo .logo-text-sub {
   color: var(--secondary);
 }
 
